@@ -7,7 +7,7 @@ This project aims to develop a **Digital Identity Management System** leveraging
 ## Technologies Used
 
 - **Frontend**: Built with **Next.js** for a fast, scalable, and SEO-friendly user interface.
-- **Backend**: **Go (Golang)** is used for the backend API, ensuring high performance and concurrency handling.
+- **Backend**: **Node.js** is used for the backend API, ensuring high performance and concurrency handling.
 - **Blockchain**: The system uses **Solidity** for writing smart contracts on the Ethereum blockchain, enabling decentralized identity management.
 - **Web3**: To interact with the blockchain and handle user authentication and identity operations.
 - **Database**: You can use a database like **PostgreSQL** or **MongoDB** for storing off-chain data, such as user metadata and transaction records.
@@ -26,7 +26,6 @@ To run this project locally, you will need the following:
 
 - **Node.js** (v16 or later)
 - **Next.js** for the frontend
-- **Go (Golang)** for the backend API
 - **Solidity** for writing Ethereum smart contracts
 - **Truffle** or **Hardhat** for Ethereum smart contract development
 - **Metamask** or any Web3-enabled wallet for interacting with the blockchain
